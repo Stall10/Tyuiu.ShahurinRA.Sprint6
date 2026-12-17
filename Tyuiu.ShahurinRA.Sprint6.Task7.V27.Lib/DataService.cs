@@ -5,6 +5,11 @@ public class DataService : ISprint6Task7V27
 {
     public int[,] GetMatrix(string filePath)
     {
+        return ReplaceFifthRowNegatives(LoadMatrix(filePath));
+    }
+
+    public int[,] LoadMatrix(string filePath)
+    {
         int[][] rows = File.ReadAllLines(filePath)
             .Where(line => !string.IsNullOrWhiteSpace(line))
             .Select(line => line.Split(';', StringSplitOptions.RemoveEmptyEntries).Select(value => int.Parse(value.Trim(), CultureInfo.InvariantCulture)).ToArray())

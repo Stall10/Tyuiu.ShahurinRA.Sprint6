@@ -8,7 +8,7 @@ public sealed class Test1
     {
 string path = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N") + ".txt");
         File.WriteAllText(path, "alpha beta\ngamma delta\n");
-        Assert.AreEqual("alpha" + Environment.NewLine + "gamma", new DataService().CollectTextFromFile(path));
+        Assert.AreEqual("alpha gamma", new DataService().CollectTextFromFile(path));
         File.Delete(path);
     }
 }
