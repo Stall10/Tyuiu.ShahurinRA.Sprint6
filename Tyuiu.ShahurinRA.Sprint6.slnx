@@ -1,0 +1,42 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task0.V2.Lib/Tyuiu.ShahurinRA.Sprint6.Task0.V2.Lib.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task0.V2.Test/Tyuiu.ShahurinRA.Sprint6.Task0.V2.Test.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task0.V2/Tyuiu.ShahurinRA.Sprint6.Task0.V2.csproj" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task1.V5.Lib/Tyuiu.ShahurinRA.Sprint6.Task1.V5.Lib.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task1.V5.Test/Tyuiu.ShahurinRA.Sprint6.Task1.V5.Test.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task1.V5/Tyuiu.ShahurinRA.Sprint6.Task1.V5.csproj" />
+  </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task2.V2.Lib/Tyuiu.ShahurinRA.Sprint6.Task2.V2.Lib.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task2.V2.Test/Tyuiu.ShahurinRA.Sprint6.Task2.V2.Test.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task2.V2/Tyuiu.ShahurinRA.Sprint6.Task2.V2.csproj" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task3.V19.Lib/Tyuiu.ShahurinRA.Sprint6.Task3.V19.Lib.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task3.V19.Test/Tyuiu.ShahurinRA.Sprint6.Task3.V19.Test.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task3.V19/Tyuiu.ShahurinRA.Sprint6.Task3.V19.csproj" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task4.V19.Lib/Tyuiu.ShahurinRA.Sprint6.Task4.V19.Lib.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task4.V19.Test/Tyuiu.ShahurinRA.Sprint6.Task4.V19.Test.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task4.V19/Tyuiu.ShahurinRA.Sprint6.Task4.V19.csproj" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task5.V12.Lib/Tyuiu.ShahurinRA.Sprint6.Task5.V12.Lib.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task5.V12.Test/Tyuiu.ShahurinRA.Sprint6.Task5.V12.Test.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task5.V12/Tyuiu.ShahurinRA.Sprint6.Task5.V12.csproj" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task6.V22.Lib/Tyuiu.ShahurinRA.Sprint6.Task6.V22.Lib.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task6.V22.Test/Tyuiu.ShahurinRA.Sprint6.Task6.V22.Test.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task6.V22/Tyuiu.ShahurinRA.Sprint6.Task6.V22.csproj" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task7.V27.Lib/Tyuiu.ShahurinRA.Sprint6.Task7.V27.Lib.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task7.V27.Test/Tyuiu.ShahurinRA.Sprint6.Task7.V27.Test.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint6.Task7.V27/Tyuiu.ShahurinRA.Sprint6.Task7.V27.csproj" />
+  </Folder>
+</Solution>
