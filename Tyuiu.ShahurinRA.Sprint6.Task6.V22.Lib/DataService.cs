@@ -7,6 +7,6 @@ public class DataService : ISprint6Task6V22
         string[] words = File.ReadAllLines(filePath)
             .Select(line => line.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries).FirstOrDefault() ?? string.Empty)
             .ToArray();
-        return string.Join(" ", words);
+        return string.Join(" ", words).TrimEnd();
     }
 }
